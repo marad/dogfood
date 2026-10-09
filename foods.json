@@ -9,6 +9,6 @@
     { "name": "Jagnięcina" },
     { "name": "Wieprzowina", "kcalPer100g": 117 },
     { "name": "Konina", "kcalPer100g": 122 },
-    { "name": "Królik" }
+    { "name": "Królik", "kcalPer100g": 91 }
   ]
 }
