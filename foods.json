@@ -1,5 +1,5 @@
 {
-  "dailyKcal": 275,
+  "dailyKcal": 300,
   "mealsPerDay": 2,
   "foods": [
     { "name": "Indyk", "kcalPer100g": 93.5 },
@@ -9,6 +9,8 @@
     { "name": "Jagnięcina" },
     { "name": "Wieprzowina", "kcalPer100g": 117 },
     { "name": "Konina", "kcalPer100g": 122 },
-    { "name": "Królik", "kcalPer100g": 91 }
+    { "name": "Królik", "kcalPer100g": 91 },
+    { "name": "Kangur", "kcalPer100g": 114 },
+    { "name": "Jeleń", "kcalPer100g": 92 }
   ]
 }
